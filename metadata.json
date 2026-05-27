@@ -1,0 +1,6 @@
+{
+  "name": "Smart Inventory & Supply Chain Management System",
+  "description": "An enterprise-grade inventory, demand forecasting, and supply chain tracking system powered by AI recommendations, real-time logging, and supplier analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
